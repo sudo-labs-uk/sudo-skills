@@ -102,11 +102,11 @@
     <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#23201C" x="436" y="520" text-anchor="end">show-me</text>
     <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" fill="#5C564E" x="436" y="543" text-anchor="end">draws the change, from HumanLayer</text>
 
-    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#23201C" x="962" y="458" text-anchor="start">humanizer</text>
-    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" fill="#5C564E" x="962" y="481" text-anchor="start">takes the AI tells out, from Siqi Chen</text>
+    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#23201C" x="962" y="458" text-anchor="start">clarity</text>
+    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" fill="#5C564E" x="962" y="481" text-anchor="start">rewrites prose plainly, from Addy Osmani</text>
 
-    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#23201C" x="484" y="390" text-anchor="end">ce-noslop</text>
-    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" fill="#5C564E" x="484" y="413" text-anchor="end">prose tests, from Compound Engineering</text>
+    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#23201C" x="484" y="390" text-anchor="end">stop-slop</text>
+    <text font-family="Inter, &quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" fill="#5C564E" x="484" y="413" text-anchor="end">terse prose rules, from Hardik Pandya</text>
   </g>
 
   <!-- rootstock -->

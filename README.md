@@ -37,9 +37,8 @@ To try an edit before it merges, start a session with `claude --plugin-dir` poin
 your checkout.
 
 Block separately installed copies of sudo's skills with a `Skill(...)` deny rule, such
-as Addy Osmani's `clarity`, or a Matt
-Pocock plugin's `tdd`, `code-review` and `pr`. Otherwise both copies sit side by side
-under different prefixes.
+as Addy Osmani's `clarity` or a Matt Pocock plugin's `tdd`, `code-review` and `pr`.
+Otherwise both copies sit side by side under different prefixes.
 
 ### OpenClaw
 
@@ -76,8 +75,8 @@ claude-mem (Apache-2.0), `show-me` from HumanLayer (MIT). Two more cover prose:
 `clarity` (MIT, from Addy Osmani) drafts, rewrites and reviews prose a person will
 read, and `stop-slop` (MIT) holds terse, direct prose rules to draft against. The
 planned product-work sequence will require a `clarity` rewrite pass before a spec,
-ticket, PR body or repository document is published. Each
-skill's `UPSTREAM.md` lists what sudo changed, if anything.
+ticket, PR body or repository document is published. Each skill's `UPSTREAM.md` lists
+what sudo changed, if anything.
 
 Six are sudo's own. `ask` sets how every skill puts a question to the user: one
 question per turn, through `AskUserQuestion` in Claude Code and numbered buttons on
