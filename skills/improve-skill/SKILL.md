@@ -57,8 +57,8 @@ Each command below may run in a fresh shell, so write the path out in full where
 
 5. Commit, push and open the pull request. Write the body to a file first: which skill
    changed, what happened in the session (the step, what the skill told you, what
-   turned out to be true), and what the edit changes. Pass it through `humanizer`, then
-   `no-slop`.
+   turned out to be true), and what the edit changes. Pass it through `clarity` in rewrite
+   mode.
 
    ```sh
    git -C <wt> add -A && git -C <wt> commit -m "<skill>: <what changes>"
